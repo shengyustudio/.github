@@ -1,6 +1,6 @@
 ## ShengyuStudio
 
-Small indie studio. We make PC games and a couple of free web apps. Shengyu (胜遇) is a red bird from the Classic of Mountains and Seas, hence the logo.
+Small indie studio. We make PC games and a few web apps. Shengyu (胜遇) is a red bird from the Classic of Mountains and Seas, hence the logo.
 
 **Games on Steam**
 
@@ -13,6 +13,7 @@ Small indie studio. We make PC games and a couple of free web apps. Shengyu (胜
 
 - [JotJam](https://getjotjam.com): sketch pad, floor plan maker and online piano / guitar / drums in the browser
 - [FateTown](https://fatetown.com): fortune telling (BaZi, tarot, I Ching and more) in a 3D town you walk around
+- [TrekCut](https://trekcut.com): turns a GPX track and trip photos into a map video, made in the browser
 
 **Open data and code here**
 
